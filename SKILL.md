@@ -9,7 +9,7 @@ description: "快手公开数据时间线（只读）：关键词搜视频、博
 description_zh: "快手公开数据时间线接口（只读）：作品详情、视频评论、博主作品与粉丝数据、关键词搜视频，按发布时间排布并回溯历史，复盘发文节奏、互动数变化与话题升温过程"
 description_en: "Read-only Kuaishou timeline data source, no account login, no ban risk. One command returns a creator's public posting history as structured JSON arranged by publish time, so AI can reconstruct the account timeline and review cadence. Capabilities: 1) Keyword video search sorted by general, newest or most liked, inside 1-day / 7-day / 30-day windows, with duration filters (under 1 min, 1-5 min, over 5 min). 2) Creator post listing sorted by newest or hottest, keeping original publish times for backtracking; interactions-only mode (--limit 0) returns fans, likes and follows. 3) Post detail: caption, plays, likes, comments, collects, shares. 4) Comment scraping for sentiment review. 5) Recipes: map posting rhythm, compare metrics before vs after a topic heats up, trace viral videos. Scale: pay-as-you-go up to 10,000 items per call; monthly plans cap search at 30, posts at 50, comments at 60, then PLAN_LIMIT. Zero dependencies, Node.js 16.14+, GUAIKEI_API_TOKEN."
 license: MIT
-version: 1.1.5
+version: 1.1.6
 author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
@@ -182,7 +182,7 @@ node "<SKILL_ROOT>/scripts/kuaishou/search-cli.js" --keyword "AI 教程" --sort 
   "message": "搜索任务完成",
   "timestamp": "2026/10/26 16:20:00",
   "request": { "command": "search", "keyword": "具身智能", "sort": 2, "time": 0, "duration": 0, "limit": 20 },
-  "metadata": { "skill_version": "1.1.5", "runtime_version": "22.22.2", "execution_time": 8421 },
+  "metadata": { "skill_version": "1.1.6", "runtime_version": "22.22.2", "execution_time": 8421 },
   "results": [{ "id": "3xabc", "caption": "..." }],
   "cost": 0.08
 }
